@@ -1,0 +1,43 @@
+*~
+_*
+*.o
+*.d
+*.asm
+*.sym
+*.img
+/mkfs/mkfs
+/kernel/kernel
+/user/usys.S
+.gdbinit
+TAGS
+
+# Clangd
+compile_commands.json
+compile_commands.events.json
+.cache
+
+# Python
+__pycache__/
+/logs/
+/test-xv6.out
+
+# Локальные настройки редактора и временные файлы macOS
+/.idea/
+.DS_Store
+/library-read-*/
+
+# Отчеты и документация остаются только на компьютере
+/doc/
+/output/
+*.docx
+*.pdf
+
+# Логи и архивы результатов
+*.log
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Копия README для образа xv6 создается из README.md при сборке
+/README
